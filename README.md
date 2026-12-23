@@ -1,5 +1,10 @@
 # Smart Retail Supply Chain Analytics
 
+
+**Live Application:** [Smart Retail Supply Chain Analytics](https://smart-retail-supply-chain.streamlit.app/)
+
+**Interactive Application Documentation:** [Streamlit Application Guide](_app/README.md)
+
 ### Inventory Optimization, Demand Forecasting & Pricing Intelligence
 
 **AICTE | IBM SkillsBuild Data Analytics with AI Internship Project | BharatCares**

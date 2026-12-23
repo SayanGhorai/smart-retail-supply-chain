@@ -173,8 +173,37 @@ Final local verification completed on 23 December 2026:
 
 The original model was not retrained.
 
-Cloud deployment and its independent runtime verification
-remain separate from these local validation results.
+## Live cloud deployment
+
+Deployment completed on 23 December 2026.
+
+**Public application:** [Smart Retail Supply Chain Analytics](https://smart-retail-supply-chain.streamlit.app/)
+
+The application was independently opened in a separate browser
+without requiring sign-in. All six application pages loaded
+successfully on Streamlit Community Cloud.
+
+Hosted verification included:
+
+- Executive overview: 73,000 complete historical records.
+- Units sold: 9.96 million.
+- Estimated net sales: 494.34 million dataset price units.
+- Average inventory: 274.48.
+- Inventory intelligence: 4 shortage risk records,
+  50,672 excess inventory records and 8 additional units.
+- ABC-XYZ segmentation: 20 products.
+- Default interactive model prediction: 118.78 units.
+- Forecast evaluation: 9,200 records, ML MAE 68.95
+  and ML R2 approximately 0.3390.
+
+The 59 automated regression tests were executed locally
+in the isolated deployment snapshot. Cloud verification
+was an interactive browser smoke test, not a separate
+cloud execution of the complete automated test suite.
+
+Hosting uses Streamlit Community Cloud and the main GitHub
+branch. The application is an educational demonstration
+using historical synthetic data, not a live retail system.
 
 ## Limitations
 
