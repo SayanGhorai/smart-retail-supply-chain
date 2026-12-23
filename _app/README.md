@@ -12,8 +12,9 @@ It reuses the original cleaned retail dataset, fitted preprocessing
 pipeline, trained Linear Regression model and verified analytical
 methodology without retraining the model.
 
-The original internship submission is preserved on the main branch.
-Application development is maintained on the streamlit-development branch.
+The original completed internship project is preserved in the repository
+and its Git history. The main branch now includes the verified interactive
+Streamlit application as a post-internship portfolio extension.
 
 ## Application features
 
@@ -112,7 +113,7 @@ Run the automated regression tests:
 ## Streamlit Community Cloud configuration
 
 - Repository: SayanGhorai/smart-retail-supply-chain
-- Branch: streamlit-development
+- Branch: main
 - Main file path: _app/app.py
 - Python version: 3.12
 - Dependencies: _app/requirements.txt
